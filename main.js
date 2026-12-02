@@ -1,1 +1,1 @@
-w
+console.log('Hello, Ardo!');
